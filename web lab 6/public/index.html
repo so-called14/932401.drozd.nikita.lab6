@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Фиктивный прогноз погоды на 1–7 дней">
+    <title>Прогноз погоды</title>
+    <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+    <header>
+        <figure class="avatar">
+            <img src="/img/trodatome(klaud).jpg" alt="Аватар" class="img">
+        </figure>
+        <h1>Прогноз погоды</h1>
+        <p>Фиктивные данные на 1–7 дней для городов: Томск, Москва, Пермь, Самара, Омск</p>
+    </header>
+
+    <nav class="main-nav" aria-label="Навигационное меню">
+        <ul class="nav-list">
+            <li><a href="#forecast">Прогноз</a></li>
+            <li><a href="/about">О себе</a></li>
+        </ul>
+    </nav>
+
+    <main class="inmain">
+        <section id="forecast">
+            <h2>Прогноз погоды</h2>
+
+            <form id="forecastForm" class="form-block" novalidate>
+                <div>
+                    <label for="citySelect">Город</label>
+
+                    <select id="citySelect" name="city">
+                        <option value="tomsk">Томск</option>
+                        <option value="moscow">Москва</option>
+                        <option value="perm">Пермь</option>
+                        <option value="samara">Самара</option>
+                        <option value="omsk">Омск</option>
+                    </select>
+                </div>
+
+                <div>
+                    <label for="daysInput">Дней (1–7)</label>
+                    <input id="daysInput" type="number" name="days" min="1" max="7" value="3">
+                </div>
+
+                <button type="submit" class="btn">Показать прогноз</button>
+                <p id="forecastError" class="form-error" role="alert" aria-live="polite"></p>
+            </form>
+
+            <div id="forecastResult" class="forecast-grid" aria-live="polite"></div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Copyright © 2026. Никита Дрозд</p>
+    </footer>
+</body>
+</html>
