@@ -88,13 +88,32 @@ img {
     min-width: 0;
 }
 
+.forecast-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 16px;
+}
+
+.forecast-card {
+    padding: 16px;
+    border: 3px solid var(--color-accent);
+    border-radius: 20px;
+    text-align: center;
+}
+
+.forecast-card .temp {
+    font-size: 24px;
+    font-weight: bold;
+    margin: 8px 0;
+}
+
 .form-block {
     max-width: 480px;
 }
 
 .form-block input,
-.form-block select,
-.form-block textarea {
+.form-block select {
     border: 1px solid var(--color-accent);
     width: 100%;
     padding: 8px;
@@ -109,6 +128,7 @@ img {
 }
 
 .form-error {
+    padding-top: 12px;
     display: block;
     width: 100%;
     margin: 0;

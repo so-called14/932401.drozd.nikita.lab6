@@ -1,0 +1,15 @@
+{
+    "id": "/",
+    "name": "Прогноз погоды — Никита",
+    "short_name": "Погода",
+    "description": "Фиктивный прогноз погоды на 1–7 дней",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#D3D3D3",
+    "theme_color": "#0000FF",
+    "icons": [
+    { "src": "/img/trodatome-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/img/trodatome-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" }
+    ]
+}
